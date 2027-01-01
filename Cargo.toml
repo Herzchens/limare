@@ -1,0 +1,15 @@
+[package]
+name = "limare"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.96"
+description = "Fifty realtime audio effects for 48 kHz stereo, with every formula written down"
+license = "MPL-2.0"
+repository = "https://github.com/Herzchens/limare"
+keywords = ["audio", "dsp", "reverb", "effects", "spatial"]
+categories = ["multimedia::audio"]
+exclude = ["/.github", "/deny.toml"]
+
+[lints.rust]
+unsafe_code = "forbid"
+missing_docs = "warn"
