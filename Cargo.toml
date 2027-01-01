@@ -8,8 +8,20 @@ license = "MPL-2.0"
 repository = "https://github.com/Herzchens/limare"
 keywords = ["audio", "dsp", "reverb", "effects", "spatial"]
 categories = ["multimedia::audio"]
-exclude = ["/.github", "/deny.toml"]
+exclude = ["/.github", "/deny.toml", "/tests"]
+
+[dependencies]
+realfft = "3.5"
+serde = { version = "1.0.229", features = ["derive"] }
+
+[dev-dependencies]
+dhat = "0.3"
+serde_json = "1.0.154"
 
 [lints.rust]
 unsafe_code = "forbid"
 missing_docs = "warn"
+
+# The tests process minutes of audio.
+[profile.test]
+opt-level = 2
