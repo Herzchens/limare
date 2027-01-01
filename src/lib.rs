@@ -1,6 +1,8 @@
 //! Fifty realtime audio effects for 48 kHz stereo.
 //!
 //! Audio is interleaved stereo `f32` at [`SAMPLE_RATE`]; the crate does no I/O.
+//! The README of the repository has the formula and the constants of each
+//! effect.
 //!
 //! ```
 //! use limare::{Budget, Effect, Processor, Profile};
@@ -73,6 +75,11 @@ pub use processor::Processor;
 pub use profile::{MAX_VOLUME, Profile, ProfileError, TEMPO_RANGE, Toggle};
 pub use smart::SmartMixer;
 pub use transition::TransitionMixer;
+
+/// Runs the example of the README.
+#[cfg(doctest)]
+#[doc = include_str!("../README.md")]
+struct Readme;
 
 /// Sample rate of all audio, in Hz.
 pub const SAMPLE_RATE: u32 = 48_000;
